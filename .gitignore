@@ -1,0 +1,10 @@
+# Private evidence may contain account names or email addresses.
+FL-01-workflow-audit/evidence-private/*
+!FL-01-workflow-audit/evidence-private/README.md
+
+# Generated QA files and local caches.
+tmp/
+qa/
+__pycache__/
+*.pyc
+
